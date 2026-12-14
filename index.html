@@ -376,7 +376,7 @@
     <p class="kicker">팀 프로젝트</p>
     <p class="lead">여러 은행의 거래 보고를 모아 하루 단위로 분석하고, 의심 거래 묶음을 조사자에게 제공</p>
   </div>
-  <div class="mfacts"><div><h5><svg><use href="#i-run"/></svg>사용/운영</h5><p>과정 최종 시연까지. 공개 합성 데이터, 실사용자 없음</p></div><div><h5><svg><use href="#i-spark"/></svg>AI 코딩 도구</h5><p>Claude Code</p></div><div><h5><svg><use href="#i-ext"/></svg>저장소, 서비스</h5><div class="mlinks"><span class="lbtn off"><svg><use href="#i-lock"/></svg>팀 저장소 비공개</span></div></div></div>
+  <div class="mfacts"><div><h5><svg><use href="#i-run"/></svg>사용/운영</h5><p>과정 최종 시연까지. 공개 합성 데이터, 실사용자 없음</p></div><div><h5><svg><use href="#i-spark"/></svg>AI 코딩 도구</h5><p>Claude Code</p></div><div><h5><svg><use href="#i-ext"/></svg>저장소, 서비스</h5><div class="mlinks"><a class="lbtn" href="https://github.com/JiwonXD/AML-Monitoring" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>Repo</a></div></div></div>
   <div class="minfo">
     <div><h5>구조와 흐름</h5><ul class="feat"><li>은행이 올린 거래 파일을 검증해 원장에 쌓고, 같은 거래의 송신 보고와 수신 보고를 하나로 통합</li><li>하루치 거래를 분석 작업으로 묶어 Python 워커와 탐지 모델 추론 서버에 넘기고, 받은 점수를 의심 거래 묶음에 반영</li><li>조사자는 대시보드에서 의심 거래 묶음과 관련 거래 내역을 조회</li></ul></div>
     <div class="mine"><h5>맡은 부분</h5><ul><li><b>설계</b>DB, 일별 분석 흐름</li><li><b>Backend</b>은행 수집, 원장, 조사 API</li><li><b>Backend</b>Python 분석 워커 연결</li><li><b>QA</b>통합 검증</li></ul></div>
